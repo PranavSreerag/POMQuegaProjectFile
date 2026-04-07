@@ -1,0 +1,1 @@
+This is the same QUEGA Quest and Games files as before , but its arranged in POM format and also the code in the runner class needs to be executed adn the games can be automated and ran in any order that they way want with the use of the TestNG framework.
